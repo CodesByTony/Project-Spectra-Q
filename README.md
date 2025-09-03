@@ -24,7 +24,7 @@ The entire project, from data generation to deployment, was built using a modern
 ## 🚀 How to Run
 
 1. Clone the repository: `git clone https://github.com/YourUsername/Project-Spectra-Q.git`
-2. Install dependencies: `pip install -r requirements.txt` (You'll need to create this file)
+2. Install dependencies: `pip install -r requirements.txt`
 3. Run the Streamlit app: `streamlit run app.py`
 
 ---
